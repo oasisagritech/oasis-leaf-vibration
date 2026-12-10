@@ -32,7 +32,7 @@ A leaf transmits mechanical waves. Experiments in Arabidopsis found changes in d
 
   Recordings of airborne emissions under stress concern sound production. Testing perception requires an exposure and a biological response. [Source](https://pubmed.ncbi.nlm.nih.gov/37001499/)
 
-- **Dryad archive for stressed-plant sound recordings.** 
+- **Dryad archive for stressed-plant sound recordings.**
 
   A reference dataset for a later emission-analysis project. It is unsuitable as a calibration recording for leaf-coupled feeding playback. [Source](https://datadryad.org/dataset/doi%3A10.5061/dryad.jwstqjqf7)
 
