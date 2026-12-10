@@ -41,6 +41,12 @@ The summary command reports prespecified contrasts of within-block means and per
 
 A waveform by itself cannot establish plant perception, the presence of a pest, or a farmer’s need to irrigate.
 
+## Cite
+
+Haddad H. (2026). Leaf Vibration v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072113
+
+This DOI always resolves to the latest archived version.
+
 ## Licensing
 
 Software is licensed under the MIT license in [LICENSE](LICENSE). Documentation and example data are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party publications retain their own rights.
