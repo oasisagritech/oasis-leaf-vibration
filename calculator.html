@@ -1,0 +1,24 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content=width=device-width><title>Leaf Vibration calculator</title><main><h1>Leaf Vibration</h1><section><h2>Try a measurement</h2><p>All inputs are RMS velocity in mm/s from matched windows and frequency band. Use calibrated measurements. For silent shams archive the trace separately; this check requires a nonzero target. The starting values are synthetic. Calculations run on this device.</p><form id="measurement-form"><label>Target RMS velocity (mm/s)<input type="number" step="any" required value="0.5"></label><label>Measured leaf RMS velocity (mm/s)<input type="number" step="any" required value="0.45"></label><label>Background RMS velocity (mm/s)<input type="number" step="any" required value="0.045"></label><button type="submit">Calculate</button><output aria-live="polite"></output></form></section><script>function requireValue(valid) {
+  if (!valid) throw new Error("Check input ranges, counts and units.");
+}
+function calculate(values) {
+    requireValue(values.every(Number.isFinite));
+    const [target, delivered, background] = values;
+    requireValue(values.every(x => x > 0));
+    return [100 * (delivered / target - 1), 20 * (Math.log10(delivered) - Math.log10(background))];
+}
+const form = document.querySelector("#measurement-form");
+const output = form.querySelector("output");
+function update() {
+  try {
+    const values = Array.from(form.querySelectorAll("input"), input => input.valueAsNumber);
+    const result = calculate(values);
+    requireValue(result.every(Number.isFinite));
+    output.textContent = result.map((n, i) => ["Delivery error (%)", "Signal to background (dB)"][i] + " = " + Number(n.toPrecision(6))).join("\n");
+  } catch (error) {
+    output.textContent = error.message;
+  }
+}
+form.addEventListener("submit", event => { event.preventDefault(); update(); });
+form.addEventListener("input", () => { output.textContent = "Calculate to update the result."; });
+update();</script></main></html>

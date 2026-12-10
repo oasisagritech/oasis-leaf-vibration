@@ -1,0 +1,1 @@
+timestamp_utc,record_id,block,unit_id,arm,cultivar,batch,operator,raw_file,exemplar_id,attachment_point,wav_file,band_low_hz,band_high_hz,velocity_rms_mm_s,background_rms_mm_s,assay_value,assay_unit,deviation
