@@ -1,6 +1,6 @@
 # Leaf Vibration
 
-**Software prototype (TRL 3)** · Delivered vibration calculation. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+**Concept (TRL 2)** · Delivered vibration calculation: software checked on synthetic data only ([checks and limits](SOFTWARE-EVIDENCE.md)). No physical build, real data or field trial yet.
 
 A contact actuator plays a recording into a leaf. A second measurement checks the motion delivered at a marked point. A partner laboratory can then compare plants exposed to different patterns under the same physical setup.
 
@@ -8,7 +8,7 @@ A contact actuator plays a recording into a leaf. A second measurement checks th
 
 ## Current evidence
 
-Research instrument with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
+Research instrument concept with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
 
 ## Assemble the first bench
 
