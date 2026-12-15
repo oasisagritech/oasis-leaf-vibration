@@ -3,18 +3,16 @@ cff-version: 1.2.0
 message: If you use this work, please cite it as below.
 type: software
 title: 'Leaf Vibration: measured playback of vibration signals into leaves'
-abstract: 'A contact actuator plays a recorded vibration into a leaf while a reference measurement checks
-  the RMS velocity delivered at a marked point, so that plant responses to different patterns can be compared
-  under the same physical setup. The kit holds offline analysis and trial-allocation software, a study
-  protocol, an annotated bibliography and a parts list. It is a research concept: the software has passed
-  automated tests on synthetic data only, and hardware calibration, plant trials and field performance
-  have not been verified.'
+abstract: Leaf Vibration software prototype for delivered vibration calculation. The example gave −10%
+  delivery error and a 20 dB signal-to-background ratio. The browser calculation and Python agreed on
+  300 generated inputs. Allocation and the separate blocked trial summary ran from the command line. Physical
+  calibration and field validation are pending.
 authors:
 - given-names: Hicham
   family-names: Haddad
   affiliation: Oasis Agritech
   orcid: https://orcid.org/0009-0006-3958-1190
-version: 0.1.0
+version: 0.2.0
 license: MIT
 repository-code: https://github.com/oasisagritech/oasis-leaf-vibration
 url: https://oasisagritech.org/products/leaf-vibration/

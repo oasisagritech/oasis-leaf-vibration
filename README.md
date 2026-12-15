@@ -1,12 +1,14 @@
 # Leaf Vibration
 
+**Software prototype (TRL 3)** · Delivered vibration calculation. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+
 A contact actuator plays a recording into a leaf. A second measurement checks the motion delivered at a marked point. A partner laboratory can then compare plants exposed to different patterns under the same physical setup.
 
 **How much of a playback signal actually reaches a leaf, and does the plant respond to its pattern?** [Product page](https://oasisagritech.org/products/leaf-vibration/) · [Study page](https://oasisagritech.org/studies/plant-senses/leaf-vibration/) · [Research programme](https://oasisagritech.org/studies/plant-senses/)
 
 ## Current evidence
 
-Research instrument concept with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
+Research instrument with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
 
 ## Assemble the first bench
 
@@ -43,7 +45,7 @@ A waveform by itself cannot establish plant perception, the presence of a pest, 
 
 ## Cite
 
-Haddad H. (2026). Leaf Vibration v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072113
+Haddad H. (2026). Leaf Vibration v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072113
 
 This DOI always resolves to the latest archived version.
 
