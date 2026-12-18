@@ -6,11 +6,14 @@ Actuator cradle and support arm. The stand carries the actuator weight so the le
 
 Source: `leaf-vibration.scad` (OpenSCAD 2021.01 or later). Board and sensor sizes are nominal: measure yours and edit the source before printing.
 
-| File | Size X × Y × Z (mm) |
-|---|---|
-| `stl/cradle.stl` | 60.5 × 33 × 14 |
-| `stl/contact-tip.stl` | 8 × 8 × 11.9 |
-| `stl/arm.stl` | 106 × 20 × 14 |
+| File | Size X × Y × Z (mm) | Solid volume, before (cm³) | Revision 3 (cm³) | Saved |
+|---|---|---|---|---|
+| `stl/cradle.stl` | 60.5 × 33 × 14 | 11.4 | 9.7 | 16% |
+| `stl/contact-tip.stl` | 8 × 8 × 11.9 | 0.2 | 0.2 | 1% |
+| `stl/arm.stl` | 106 × 20 × 14 | 13.3 | 11.3 | 15% |
+| **All** | | 25.0 | 21.1 | 15% |
+
+**Revision 3 (2026-12-18):** The exciter cradle has a slim, filleted neck to a rounded bolt boss; the support bar is a diamond truss with rounded top edges and end; the contact tip has a chamfered base. Hole sizes and positions, seats, fits and overall sizes are unchanged; checked with `parts_check.json` (OasisAgritech parts checker). Solid volume is the plastic in a fully solid part; real prints use less with infill.
 
 3D view: https://oasisagritech.org/designs/leaf-vibration/
 

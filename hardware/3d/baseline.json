@@ -1,0 +1,32 @@
+{
+  "cradle": {
+    "volume": 11438.9,
+    "bed_area": 1167.0,
+    "overhang": 47.2,
+    "size": [
+      60.5,
+      33.0,
+      14.0
+    ]
+  },
+  "contact-tip": {
+    "volume": 209.9,
+    "bed_area": 50.1,
+    "overhang": 0.0,
+    "size": [
+      8.0,
+      8.0,
+      11.9
+    ]
+  },
+  "arm": {
+    "volume": 13340.1,
+    "bed_area": 995.9,
+    "overhang": 140.4,
+    "size": [
+      106.0,
+      20.0,
+      14.0
+    ]
+  }
+}
