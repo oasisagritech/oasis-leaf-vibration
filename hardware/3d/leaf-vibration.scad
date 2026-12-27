@@ -43,10 +43,10 @@ module arm() {
   }
 }
 
-if (part == "cradle") cradle();
-if (part == "contact-tip") contact_tip();
-if (part == "arm") arm();
-if (part == "all") {
+mat_scale() if (part == "cradle") cradle();
+mat_scale() if (part == "contact-tip") contact_tip();
+mat_scale() if (part == "arm") arm();
+mat_scale() if (part == "all") {
   translate([20, 20, 0]) cradle();
   translate([80, 20, 0]) contact_tip();
   translate([100, 70, 0]) arm();
