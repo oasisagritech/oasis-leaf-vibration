@@ -45,7 +45,7 @@ A waveform by itself cannot establish plant perception, the presence of a pest, 
 
 ## Cite
 
-Haddad H. (2026). Leaf Vibration v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072113
+Haddad H. (2026). Leaf Vibration v0.3.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072113
 
 This DOI always resolves to the latest archived version.
 
